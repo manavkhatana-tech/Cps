@@ -1,0 +1,13 @@
+:root{--bg:#080618;--c:#00f0ff;--p:#ff3cc8;--t:#eef}
+body{margin:0;background:var(--bg);color:var(--t);font-family:system-ui,"Noto Sans Gujarati",sans-serif;line-height:1.6}
+main{max-width:900px;margin:auto;padding:16px}
+h1,h2{color:var(--p);text-shadow:0 0 8px var(--p),0 0 22px var(--p)}
+.card{border:2px solid var(--c);border-radius:18px;padding:16px;margin:16px 0;box-shadow:0 0 14px var(--c),inset 0 0 14px #00f0ff33}
+canvas{max-width:100%;border-radius:16px;box-shadow:0 0 22px var(--p)}
+.hero{text-align:center}.hero canvas{width:220px;border-radius:50%}
+button{background:none;color:var(--c);border:1px solid var(--c);border-radius:20px;padding:6px 14px;margin:6px 4px;box-shadow:0 0 8px var(--c);cursor:pointer}
+.tag{display:inline-block;border:1px solid var(--c);border-radius:20px;padding:2px 10px;margin:3px;color:var(--c)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px}
+.g span{border:1px solid var(--p);border-radius:8px;padding:2px 6px;font-size:14px;text-align:center}
+.g b{color:var(--c)}
+.av{width:220px;height:220px;border-radius:50%;box-shadow:0 0 22px var(--p),0 0 40px var(--c)}.wide{width:100%}
